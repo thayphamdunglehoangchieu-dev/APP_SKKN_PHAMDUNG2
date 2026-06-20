@@ -1,0 +1,6 @@
+{
+  "name": "Trợ lý Viết Sáng kiến Kinh nghiệm",
+  "description": "Hệ thống trợ lý AI hỗ trợ giáo viên xây dựng, hoàn thiện và thẩm định Sáng kiến kinh nghiệm (SKKN) chuẩn hóa theo Chương trình GDPT 2018.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
